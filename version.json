@@ -1,7 +1,17 @@
 {
-  "latest": "1.7.0",
+  "latest": "1.8.0",
   "releasedAt": "2026-12-16",
   "releases": [
+    {
+      "version": "1.8.0",
+      "date": "2026-12-16",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/main/deepdict-1.8.0.apk",
+      "notes": [
+        "NextChamber: small grey 'giveup' under the chamber card (ends the run, no score record)",
+        "Exercise pages: 'giveup' sits where the next button would be; next replaces it once answered",
+        "Quiz cannot be retaken: top-bar back and Android back now give up the run (no re-entry)"
+      ]
+    },
     {
       "version": "1.7.0",
       "date": "2026-12-16",
