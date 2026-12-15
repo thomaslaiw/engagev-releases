@@ -1,7 +1,17 @@
 {
-  "latest": "1.6.0",
+  "latest": "1.7.0",
   "releasedAt": "2026-12-16",
   "releases": [
+    {
+      "version": "1.7.0",
+      "date": "2026-12-16",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/main/deepdict-1.7.0.apk",
+      "notes": [
+        "Lobby: big search circle touches the bottom edge; post card rolled back with the big orange word above the IPA; dictation top has no Eng",
+        "Lobby: Review button same size as Collections/Vocab Quiz; Revision/Challenge close together ~ slider width",
+        "Search: search bar now inside each igstory item, active = latest story; selectable passage word borders removed"
+      ]
+    },
     {
       "version": "1.6.0",
       "date": "2026-12-16",
