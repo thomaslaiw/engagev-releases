@@ -1,7 +1,16 @@
 {
-  "latest": "1.2.0",
+  "latest": "1.3.0",
   "releasedAt": "2026-12-16",
   "releases": [
+    {
+      "version": "1.3.0",
+      "date": "2026-12-16",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/main/deepdict-1.3.0.apk",
+      "notes": [
+        "Splash: automatic update check on open (like a game), no manual buttons",
+        "New small grey 'select version' link under the tagline — opens the GitHub releases page"
+      ]
+    },
     {
       "version": "1.2.0",
       "date": "2026-12-16",
