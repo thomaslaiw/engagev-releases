@@ -1,7 +1,18 @@
 {
-  "latest": "1.11.0",
+  "latest": "1.12.0",
   "releasedAt": "2026-12-16",
   "releases": [
+    {
+      "version": "1.12.0",
+      "date": "2026-12-16",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/main/deepdict-1.12.0.apk",
+      "notes": [
+        "Fix: opening /search from the lobby (no word) now shows the search bar again",
+        "Lobby: refresh/? stay in the middle layer; voice/doc back in the bottom bar (far left/right)",
+        "Lobby: sub-rect is 4 text lines tall and scrolls vertically; content below the post system is bottom-aligned",
+        "Widget: main 9w x 2h; dictation post hides the English word; etymology fallback (Wiktionary) runs in parallel with DeepSeek"
+      ]
+    },
     {
       "version": "1.11.0",
       "date": "2026-12-16",
