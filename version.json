@@ -1,7 +1,17 @@
 {
-  "latest": "1.8.0",
+  "latest": "1.9.0",
   "releasedAt": "2026-12-16",
   "releases": [
+    {
+      "version": "1.9.0",
+      "date": "2026-12-16",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/main/deepdict-1.9.0.apk",
+      "notes": [
+        "Lobby: big search circle 2x bigger; the big orange vocab now sits in the post's bottom core above the IPA",
+        "Search: after the result arrives, 4 vocabs are preloaded in the background",
+        "Widgets: text sizes match the in-app lobby post"
+      ]
+    },
     {
       "version": "1.8.0",
       "date": "2026-12-16",
