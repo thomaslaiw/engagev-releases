@@ -1,7 +1,18 @@
 {
-  "latest": "1.9.0",
+  "latest": "2.0.0",
   "releasedAt": "2026-12-16",
   "releases": [
+    {
+      "version": "2.0.0",
+      "date": "2026-12-16",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/main/deepdict-2.0.0.apk",
+      "notes": [
+        "Lobby: search circle 84px inside a 112px transparent hit area; orange word sits in the bottom core above the IPA with a gap",
+        "Lobby: etymology multi-generation prompt; hist sub-rect shows a random example sentence; dictation shows the translated sentence; widget mirrors lobby posts (2 dictation variants)",
+        "Lobby: sub-rect width aligns with the post card; voice button = speech-to-text into search + wave above the search button; drag fix (no swipe without a real drag)",
+        "Exercise: bottom area always visible (giveup before answering); hover/missed drag handling"
+      ]
+    },
     {
       "version": "1.9.0",
       "date": "2026-12-16",
