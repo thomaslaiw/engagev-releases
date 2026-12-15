@@ -1,7 +1,16 @@
 {
-  "latest": "1.4.0",
+  "latest": "1.5.0",
   "releasedAt": "2026-12-16",
   "releases": [
+    {
+      "version": "1.5.0",
+      "date": "2026-12-16",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/main/deepdict-1.5.0.apk",
+      "notes": [
+        "design.xml re-read: lobbypost is orangestoked (orange stroke) with a whitegray body",
+        "lobbybtn shadowstoked — the lobby buttons are now stroked white buttons"
+      ]
+    },
     {
       "version": "1.4.0",
       "date": "2026-12-16",
