@@ -1,7 +1,18 @@
 {
-  "latest": "1.10.0",
+  "latest": "1.11.0",
   "releasedAt": "2026-12-16",
   "releases": [
+    {
+      "version": "1.11.0",
+      "date": "2026-12-16",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/main/deepdict-1.11.0.apk",
+      "notes": [
+        "Lobby: search bar height = its search icon (32px), icon without border; big search circle = 1.25 x btmbar.h (70px)",
+        "Lobby: refresh / ? moved to the middle layer; voice + doc moved to the top corners of the post system; voice fills the search bar live",
+        "Widgets: main 9w x 3h, sub 9w x 1h (12-col screen); dictation widget post hides the English word on top",
+        "Main post shows only 1 etymology generation"
+      ]
+    },
     {
       "version": "1.10.0",
       "date": "2026-12-16",
