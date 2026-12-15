@@ -1,7 +1,16 @@
 {
-  "latest": "1.1.0",
+  "latest": "1.2.0",
   "releasedAt": "2026-12-16",
   "releases": [
+    {
+      "version": "1.2.0",
+      "date": "2026-12-16",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/main/deepdict-1.2.0.apk",
+      "notes": [
+        "Lobby '?' now opens AI Tutor to explain the current word (when it means this Chinese word)",
+        "Revision / Challenge row centred (was pinned to the edges)"
+      ]
+    },
     {
       "version": "1.1.0",
       "date": "2026-12-16",
