@@ -1,7 +1,17 @@
 {
-  "latest": "1.5.0",
+  "latest": "1.6.0",
   "releasedAt": "2026-12-16",
   "releases": [
+    {
+      "version": "1.6.0",
+      "date": "2026-12-16",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/main/deepdict-1.6.0.apk",
+      "notes": [
+        "Lobby: bigger Revision/Challenge, border on '?', plain triangles, consistent search bar, voice/doc/search labels, post card restructured (top + whitegray rect)",
+        "Search: title left + typo check (optimistc → optimistic), no correct/incorrect counts, no brief-etymology row, story preload, search bar synced with lobby",
+        "Background asks more often; lobby query persists (no reset); widget: random 28 vocab, in-app-like layout (pos + translated)"
+      ]
+    },
     {
       "version": "1.5.0",
       "date": "2026-12-16",
