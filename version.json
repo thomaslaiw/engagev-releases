@@ -1,7 +1,16 @@
 {
-  "latest": "1.3.0",
+  "latest": "1.4.0",
   "releasedAt": "2026-12-16",
   "releases": [
+    {
+      "version": "1.4.0",
+      "date": "2026-12-16",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/main/deepdict-1.4.0.apk",
+      "notes": [
+        "Every component now has the stroke: 1px top/left/right, 2px bottom (raw text stays plain)",
+        "Etymology is richer: numbered stages with combination + elements (language in blue) like the base44 version"
+      ]
+    },
     {
       "version": "1.3.0",
       "date": "2026-12-16",
