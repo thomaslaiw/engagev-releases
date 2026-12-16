@@ -1,7 +1,17 @@
 {
-  "latest": "1.12.0",
+  "latest": "1.13.0",
   "releasedAt": "2026-12-16",
   "releases": [
+    {
+      "version": "1.13.0",
+      "date": "2026-12-16",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/main/deepdict-1.13.0.apk",
+      "notes": [
+        "Search: two-stage fetch — fast first call (example sentence + its Chinese keyword, one-line etymology, IPA, meaning, typo) then a background detail call (etymology tree, phrasal verbs, adverbs, prepositions)",
+        "Search UI: IPA small grey next to the title word; bar under the search bar = one-line etymology with like/dislike; typo aligned right showing the correct spelling with wrong letters bolded",
+        "Search: the igstory slider keeps previously searched vocab (history) — swipe back to review"
+      ]
+    },
     {
       "version": "1.12.0",
       "date": "2026-12-16",
