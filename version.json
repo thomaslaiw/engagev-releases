@@ -1,7 +1,18 @@
 {
-  "latest": "1.16.0",
+  "latest": "1.17.0",
   "releasedAt": "2026-12-16",
   "releases": [
+    {
+      "version": "1.17.0",
+      "date": "2026-12-16",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/main/deepdict-1.17.0.apk",
+      "notes": [
+        "Search: the story slider is now system-driven only (overflow-hidden, no gesture scroll) — the flicker is gone; only the active story is shown (others opacity 0, pointer-events none)",
+        "Lobby: sub-rect fixed at 4 text rows (h-58px) with vertical scroll",
+        "Lobby: refresh / ? sit directly under the Revision / Challenge buttons (same x)",
+        "Lobby: prev / next grey posts lifted ~10px above the centre card"
+      ]
+    },
     {
       "version": "1.16.0",
       "date": "2026-12-16",
