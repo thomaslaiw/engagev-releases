@@ -1,7 +1,16 @@
 {
-  "latest": "1.31.0",
+  "latest": "0.1.0",
   "releasedAt": "2026-12-16",
   "releases": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-16",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/main/deepdict-0.1.0.apk",
+      "notes": [
+        "Rebrand to Engage: new low-poly faceted E + ngage logo and splash animation (V anchor -> refraction planes -> E snap -> warm pulse -> hand off to home)",
+        "Splash auto-advances to the lobby (no more hold-to-enter fingerprint)"
+      ]
+    },
     {
       "version": "1.31.0",
       "date": "2026-12-16",
