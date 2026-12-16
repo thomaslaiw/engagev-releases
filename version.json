@@ -1,7 +1,16 @@
 {
-  "latest": "1.29.0",
+  "latest": "1.30.0",
   "releasedAt": "2026-12-16",
   "releases": [
+    {
+      "version": "1.30.0",
+      "date": "2026-12-16",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/main/deepdict-1.30.0.apk",
+      "notes": [
+        "SelectablePassage: the per-word box (hover background + rounded padding) is gone — words are plain text until picked (red bold)",
+        "Passage (doc) expl card: Chinese vocab + English word on the same line, pos on the right; IPA sits between like and dislike and tapping it speaks the word"
+      ]
+    },
     {
       "version": "1.29.0",
       "date": "2026-12-16",
