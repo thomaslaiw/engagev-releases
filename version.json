@@ -1,7 +1,15 @@
 {
-  "latest": "1.30.0",
+  "latest": "1.31.0",
   "releasedAt": "2026-12-16",
   "releases": [
+    {
+      "version": "1.31.0",
+      "date": "2026-12-16",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/main/deepdict-1.31.0.apk",
+      "notes": [
+        "AI Tutor chat bubble: the per-word buttons no longer have the dd-stoke box (and no hover box) — words are plain text, tap still speaks"
+      ]
+    },
     {
       "version": "1.30.0",
       "date": "2026-12-16",
