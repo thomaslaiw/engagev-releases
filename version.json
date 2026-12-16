@@ -1,7 +1,17 @@
 {
-  "latest": "1.21.0",
+  "latest": "1.22.0",
   "releasedAt": "2026-12-16",
   "releases": [
+    {
+      "version": "1.22.0",
+      "date": "2026-12-16",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/main/deepdict-1.22.0.apk",
+      "notes": [
+        "Search: swipe right at the first story no longer blanks the page (goTo clamps < 0) — you can now swipe back to the just-searched word",
+        "Search: the background preload also fetches the detail, so sliding into a preloaded vocab no longer shows the loading spinner",
+        "Lobby: the post body is a real 7-line area (h-101px + shrink-0 — flex was shrinking it); text is vertically centred — expl and hist posts"
+      ]
+    },
     {
       "version": "1.21.0",
       "date": "2026-12-16",
