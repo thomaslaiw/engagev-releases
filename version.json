@@ -1,7 +1,16 @@
 {
-  "latest": "1.15.0",
+  "latest": "1.16.0",
   "releasedAt": "2026-12-16",
   "releases": [
+    {
+      "version": "1.16.0",
+      "date": "2026-12-16",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/main/deepdict-1.16.0.apk",
+      "notes": [
+        "Lobby: the post system (with refresh / ?) is pushed lower, right above the Collections row — no overlap with Revision / Challenge",
+        "Search: fix the story slider flicker (the pager re-align no longer fights the user's swipe)"
+      ]
+    },
     {
       "version": "1.15.0",
       "date": "2026-12-16",
