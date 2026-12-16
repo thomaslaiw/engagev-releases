@@ -1,7 +1,17 @@
 {
-  "latest": "1.18.0",
+  "latest": "1.19.0",
   "releasedAt": "2026-12-16",
   "releases": [
+    {
+      "version": "1.19.0",
+      "date": "2026-12-16",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/main/deepdict-1.19.0.apk",
+      "notes": [
+        "Lobby: the prev/next lift now follows design.xml item.y = clamp(abs(x),(0,-0.1)) (percent-based, not a fixed 10px)",
+        "Lobby: refresh / ? are right below the Revision button, same x (screen edges) and z-60",
+        "Search: debug line shows the slider state (unslidable / sys sliding / all set)"
+      ]
+    },
     {
       "version": "1.18.0",
       "date": "2026-12-16",
