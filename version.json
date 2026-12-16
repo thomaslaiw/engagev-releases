@@ -1,7 +1,18 @@
 {
-  "latest": "1.27.0",
+  "latest": "1.28.0",
   "releasedAt": "2026-12-16",
   "releases": [
+    {
+      "version": "1.28.0",
+      "date": "2026-12-16",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/main/deepdict-1.28.0.apk",
+      "notes": [
+        "Lobby like/dislike buttons change when triggered: liked = grey-filled, disliked = outline (not filled); vote remembered per post (ddb44_votes)",
+        "Lobby: post id no longer embeds Date.now() (id changes only with user actions, not time)",
+        "Lobby: loadMore queues triggers while a load is in flight (fast like/slide bursts are not dropped) — loaded posts are appended to the lobby query",
+        "Search: heavy-load frequency unchanged (1 min debug / 1 day prod)"
+      ]
+    },
     {
       "version": "1.27.0",
       "date": "2026-12-16",
