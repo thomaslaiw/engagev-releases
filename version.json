@@ -1,7 +1,16 @@
 {
-  "latest": "1.20.0",
+  "latest": "1.21.0",
   "releasedAt": "2026-12-16",
   "releases": [
+    {
+      "version": "1.21.0",
+      "date": "2026-12-16",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/main/deepdict-1.21.0.apk",
+      "notes": [
+        "Search: the whole result slider (stories + current index) is cached in localStorage (ddb44_search_session) — leaving Search and coming back no longer re-fetches",
+        "The cache is cleared only when the user goes back to the lobby (or closes the app)"
+      ]
+    },
     {
       "version": "1.20.0",
       "date": "2026-12-16",
