@@ -1,7 +1,17 @@
 {
-  "latest": "1.17.0",
+  "latest": "1.18.0",
   "releasedAt": "2026-12-16",
   "releases": [
+    {
+      "version": "1.18.0",
+      "date": "2026-12-16",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/main/deepdict-1.18.0.apk",
+      "notes": [
+        "Search: fix the blank page after the two-layer slider rewrite (the row translate was relative to each story; now the flex row itself is translated by -si*100%)",
+        "Lobby: the post body is a fixed 7 text lines tall, vertically centred (all posts same height)",
+        "Lobby: refresh / ? back to overlapping the post system (z-60), 4px lower, closer to the screen edges"
+      ]
+    },
     {
       "version": "1.17.0",
       "date": "2026-12-16",
