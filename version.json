@@ -1,7 +1,18 @@
 {
-  "latest": "1.26.0",
+  "latest": "1.27.0",
   "releasedAt": "2026-12-16",
   "releases": [
+    {
+      "version": "1.27.0",
+      "date": "2026-12-16",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/main/deepdict-1.27.0.apk",
+      "notes": [
+        "Search: search.q session now lives in sessionStorage (dropped on app terminate) and is cleared on back-to-lobby",
+        "Massive load cooldown (lib/heavyLoad.js): prod = once per day; debug = 1 minute; same post not repeated inside one load id (may repeat in a new load id)",
+        "Search: main expl slider gets 3 temp placeholder cards per story; they are replaced by React when deepSearchExamples() returns more examples (translated + Chinese keyword substring)",
+        "Lobby background batch (ask4vocab4test) now uses the same heavy-load cooldown"
+      ]
+    },
     {
       "version": "1.26.0",
       "date": "2026-12-16",
