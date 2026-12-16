@@ -1,7 +1,18 @@
 {
-  "latest": "1.13.0",
+  "latest": "1.14.0",
   "releasedAt": "2026-12-16",
   "releases": [
+    {
+      "version": "1.14.0",
+      "date": "2026-12-16",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/main/deepdict-1.14.0.apk",
+      "notes": [
+        "Widget: main 9w x 1.5h",
+        "Search: first fetch returns at least 2 example sentences, each with its Chinese keyword substring",
+        "Search: loading circle overlays the detail slider until the detail fetch lands",
+        "Search: igstory slider order = chronological (oldest searched first, just-searched last = active); preload triggers when viewing the last 2 vocab"
+      ]
+    },
     {
       "version": "1.13.0",
       "date": "2026-12-16",
