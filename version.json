@@ -1,7 +1,18 @@
 {
-  "latest": "1.22.0",
+  "latest": "1.23.0",
   "releasedAt": "2026-12-16",
   "releases": [
+    {
+      "version": "1.23.0",
+      "date": "2026-12-16",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/main/deepdict-1.23.0.apk",
+      "notes": [
+        "Lobby: quick dictation posts get the same fixed 7-line body (h-101px shrink-0, vertically centred)",
+        "Search (code.txt functions): fakelayer while the first fetch is pending (shows the typed word + spinner, AppFrame spinner off)",
+        "Search: search.q = [viewed=true] + result + [viewed=false]; slide marks the left story viewed",
+        "Search: preload is onlyifno (never adds a word already in the slider); preload appends no longer jump the active index"
+      ]
+    },
     {
       "version": "1.22.0",
       "date": "2026-12-16",
