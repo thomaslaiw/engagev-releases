@@ -1,7 +1,19 @@
 {
-  "latest": "1.28.0",
+  "latest": "1.29.0",
   "releasedAt": "2026-12-16",
   "releases": [
+    {
+      "version": "1.29.0",
+      "date": "2026-12-16",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/main/deepdict-1.29.0.apk",
+      "notes": [
+        "Challenge: scores are recorded again (addRecord on finishing the passage questions, type=challenge)",
+        "Meaning Quiz distractors: AI must NOT use US/UK spelling swaps (colour/color…) as a wrong option",
+        "Search: first fetch asks pos for the Chinese keyword; explanations that are not a full match (pos-eng, pos-cn, chinese substring, vocab-eng) are dropped before load — but at least one is always kept",
+        "Lobby: big search circle = 1.42 x btmbar.h (80px), 2px below the sub rect",
+        "Widget: main widget shorter (minHeight 58dp, padding 8dp)"
+      ]
+    },
     {
       "version": "1.28.0",
       "date": "2026-12-16",
