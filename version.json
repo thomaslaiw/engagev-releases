@@ -1,7 +1,17 @@
 {
-  "latest": "0.1.0",
+  "latest": "0.2.0",
   "releasedAt": "2026-12-16",
   "releases": [
+    {
+      "version": "0.2.0",
+      "date": "2026-12-16",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/engage_v/engage-0.2.0.apk",
+      "notes": [
+        "Light + dark theme: faceted tile bevel (270° orange bottom-right + white light-cone 光錐 + slate cast panel)",
+        "Dark theme toggle via ?theme=dark (or localStorage dd_theme)",
+        "Theme colour tokens refactored to CSS variables (rgb(var(--x)/alpha)) so opacity modifiers follow the theme"
+      ]
+    },
     {
       "version": "0.1.0",
       "date": "2026-12-16",
