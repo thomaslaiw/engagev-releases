@@ -1,7 +1,18 @@
 {
-  "latest": "0.2.3",
+  "latest": "0.2.4",
   "releasedAt": "2026-12-17",
   "releases": [
+    {
+      "version": "0.2.4",
+      "date": "2026-12-17",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/main/engage-0.2.4.apk",
+      "notes": [
+        "Like / dislike cooldown now also covers the search page (expl slider cards, the etymology bar and detail cards) — disabled + dimmed until the cooldown passes (1 min debug / 1 day prod)",
+        "Splash: the icon is the transparent-background artwork (glow shows behind it); 'select version' sits right below the icon",
+        "Recommendation: a vocab is not shown again for 5 minutes (time-window dedupe, on top of the 5-patch dedupe); the lobby keeps fetching in the background (continuous feed, tops up when <10 posts ahead)",
+        "Lobby fallback pool = the same exercise-bank vocabs as the game (bigger pool when the AI can't be used)"
+      ]
+    },
     {
       "version": "0.2.3",
       "date": "2026-12-17",
