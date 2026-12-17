@@ -1,7 +1,15 @@
 {
-  "latest": "0.2.5",
+  "latest": "0.2.6",
   "releasedAt": "2026-12-17",
   "releases": [
+    {
+      "version": "0.2.6",
+      "date": "2026-12-17",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/main/engage-0.2.6.apk",
+      "notes": [
+        "Search: the example sentences from the detail call (phrasal verbs, adverb-in-degree, prepositions) are now also used as explanation cards in the main expl slider (deduped by English sentence)"
+      ]
+    },
     {
       "version": "0.2.5",
       "date": "2026-12-17",
