@@ -1,7 +1,15 @@
 {
-  "latest": "0.2.4",
+  "latest": "0.2.5",
   "releasedAt": "2026-12-17",
   "releases": [
+    {
+      "version": "0.2.5",
+      "date": "2026-12-17",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/main/engage-0.2.5.apk",
+      "notes": [
+        "Like / dislike cooldown is now PER POST (not the whole system): voting on one post only disables that post's buttons (1 min debug / 1 day prod); other posts stay votable. Applies to lobby posts and the search page (each story, etymology bar, expl card, detail card has its own key)"
+      ]
+    },
     {
       "version": "0.2.4",
       "date": "2026-12-17",
