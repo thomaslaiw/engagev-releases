@@ -1,7 +1,18 @@
 {
-  "latest": "0.2.1",
+  "latest": "0.2.2",
   "releasedAt": "2026-12-17",
   "releases": [
+    {
+      "version": "0.2.2",
+      "date": "2026-12-17",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/main/engage-0.2.2.apk",
+      "notes": [
+        "Splash: fingerprint hold-to-enter is back — hold 1s, then the icon animation plays backwards and the app goes to the lobby",
+        "App icon: the Engage mark (orange E + ngage + V, Gemini's artwork) replaces the old default icon",
+        "Lobby: the page background can no longer be dragged left/right (body overflow-x hidden)",
+        "Settings: Theme toggle (Light / Dark) added at the top, above Local language"
+      ]
+    },
     {
       "version": "0.2.1",
       "date": "2026-12-17",
