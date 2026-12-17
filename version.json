@@ -1,7 +1,18 @@
 {
-  "latest": "0.2.6",
+  "latest": "0.2.7",
   "releasedAt": "2026-12-17",
   "releases": [
+    {
+      "version": "0.2.7",
+      "date": "2026-12-17",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/main/engage-0.2.7.apk",
+      "notes": [
+        "Rolled back: detail-call example sentences are no longer pushed into the main explanation slider — each design item keeps its own like/dislike",
+        "Detail items (phrasal verb, adverb in degree, preposition) have their own like/dislike + per-item cooldown, but they do NOT give vocab prize",
+        "Adverb in degree: tapping the adverb searches it as its own vocab",
+        "Misuse (usage_incorrect) slider is readable in dark theme (gray card on dark)"
+      ]
+    },
     {
       "version": "0.2.6",
       "date": "2026-12-17",
