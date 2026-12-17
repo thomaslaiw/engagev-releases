@@ -1,7 +1,18 @@
 {
-  "latest": "0.2.0",
-  "releasedAt": "2026-12-16",
+  "latest": "1.32.0",
+  "releasedAt": "2026-12-17",
   "releases": [
+    {
+      "version": "1.32.0",
+      "date": "2026-12-17",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/main/deepdict-1.32.0.apk",
+      "notes": [
+        "Search: the word just searched is marked viewed as well",
+        "Search: the massive load (preload batch) now shares the heavy-load cooldown (1 min debug / 1 day prod)",
+        "Lobby: bigger load per patch (AI asked for 18 vocabs, up to 10 posts per patch)",
+        "Lobby: the same vocab can appear in only 1 post within the last 5 patches (exclude list sent to the AI + local dedupe)"
+      ]
+    },
     {
       "version": "0.2.0",
       "date": "2026-12-16",
