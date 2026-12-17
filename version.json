@@ -1,7 +1,19 @@
 {
-  "latest": "0.2.2",
+  "latest": "0.2.3",
   "releasedAt": "2026-12-17",
   "releases": [
+    {
+      "version": "0.2.3",
+      "date": "2026-12-17",
+      "apk": "https://raw.githubusercontent.com/thomaslaiw/engagev-releases/main/engage-0.2.3.apk",
+      "notes": [
+        "Lobby: post vocabularies deduped hard — never the same word twice in the slider or in the last 5 patches; dictation post uses a word from the same patch (not the fixed mock)",
+        "App icon + splash artwork = engagevicon.jpeg (Gemini); splash animates the icon (fade/scale, glow) and reverses on fingerprint done",
+        "Like / dislike cooldown: after a vote both buttons are disabled (1 min debug / 1 day prod) and the pressed button is greyed 'pushed in'",
+        "Search expl slider: temp loading cards use the same art style as the loaded cards",
+        "Huge search button: icon and label are bigger"
+      ]
+    },
     {
       "version": "0.2.2",
       "date": "2026-12-17",
